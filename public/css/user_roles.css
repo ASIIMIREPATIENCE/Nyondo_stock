@@ -1,0 +1,222 @@
+ 
+        /* Custom styles to replace Tailwind utilities */
+        .bg-slate-50 { background-color: #f8fafc; }
+        .bg-slate-900 { background-color: #0f172a; }
+        .bg-slate-800 { background-color: #1e293b; }
+        .bg-white { background-color: #ffffff; }
+        .bg-slate-100 { background-color: #f1f5f9; }
+        .bg-blue-600 { background-color: #2563eb; }
+        .bg-blue-50 { background-color: #eff6ff; }
+        .bg-slate-200 { background-color: #e2e8f0; }
+        .bg-green-500 { background-color: #22c55e; }
+        
+        .text-slate-400 { color: #94a3b8; }
+        .text-slate-500 { color: #64748b; }
+        .text-slate-600 { color: #475569; }
+        .text-slate-700 { color: #334155; }
+        .text-slate-800 { color: #1e293b; }
+        .text-white { color: #ffffff; }
+        .text-blue-500 { color: #3b82f6; }
+        .text-blue-600 { color: #2563eb; }
+        .text-red-400 { color: #f87171; }
+        .text-red-600 { color: #dc2626; }
+        
+        .border-slate-200 { border-color: #e2e8f0; }
+        .border-slate-800 { border-color: #1e293b; }
+        .border-slate-100 { border-color: #f1f5f9; }
+        .border-l-4-blue { border-left: 4px solid #3b82f6; }
+        .border-l-4-slate { border-left: 4px solid #94a3b8; }
+        
+        .hover-bg-slate-800:hover { background-color: #1e293b; }
+        .hover-text-white:hover { color: #ffffff; }
+        .hover-bg-blue-700:hover { background-color: #1d4ed8; }
+        .hover-text-red-600:hover { color: #dc2626; }
+        
+        .tracking-widest { letter-spacing: 0.1em; }
+        .tracking-wider { letter-spacing: 0.05em; }
+        
+        .transition { transition: all 0.3s ease; }
+        
+        .rounded-xl { border-radius: 0.75rem; }
+        .rounded-lg { border-radius: 0.5rem; }
+        .rounded-full { border-radius: 9999px; }
+        
+        .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
+        
+        .w-5 { width: 1.25rem; }
+        .w-8 { width: 2rem; }
+        .h-8 { height: 2rem; }
+        .w-2 { width: 0.5rem; }
+        .h-2 { height: 0.5rem; }
+        
+        /* Custom nav link styles */
+        .nav-link-custom {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            color: #94a3b8;
+            text-decoration: none;
+        }
+        
+        .nav-link-custom:hover {
+            background-color: #1e293b;
+            color: #ffffff;
+        }
+        
+        /* Role card styles */
+        .role-card {
+            background-color: #ffffff;
+            padding: 1.5rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            height: 100%;
+        }
+        
+        .role-title {
+            font-size: 0.875rem;
+            font-weight: 900;
+            color: #1e293b;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .role-description {
+            font-size: 0.75rem;
+            color: #64748b;
+            margin-bottom: 0;
+        }
+        
+        /* Table styles */
+        .table-custom {
+            width: 100%;
+        }
+        
+        .table-custom thead th {
+            font-size: 0.625rem;
+            color: #94a3b8;
+            text-transform: uppercase;
+            font-weight: bold;
+            letter-spacing: 0.05em;
+            background-color: #f8fafc;
+            border-bottom: 1px solid #e2e8f0;
+            padding: 1rem 1.5rem;
+        }
+        
+        .table-custom tbody td {
+            padding: 1rem 1.5rem;
+            font-size: 0.875rem;
+            vertical-align: middle;
+        }
+        
+        .table-custom tbody tr {
+            border-bottom: 1px solid #f1f5f9;
+        }
+        
+        /* Button styles */
+        .btn-add-user {
+            background-color: #2563eb;
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+            font-weight: bold;
+            font-size: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-add-user:hover {
+            background-color: #1d4ed8;
+        }
+        
+        /* Badge styles */
+        .badge-admin {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #2563eb;
+            background-color: #eff6ff;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            display: inline-block;
+        }
+        
+        .badge-staff {
+            font-size: 0.75rem;
+            font-weight: bold;
+            color: #64748b;
+            background-color: #f1f5f9;
+            padding: 0.25rem 0.5rem;
+            border-radius: 0.25rem;
+            display: inline-block;
+        }
+        
+        /* Avatar styles */
+        .avatar-blue {
+            width: 2rem;
+            height: 2rem;
+            border-radius: 9999px;
+            background-color: #2563eb;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 0.75rem;
+        }
+        
+        .avatar-gray {
+            width: 2rem;
+            height: 2rem;
+            border-radius: 9999px;
+            background-color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #475569;
+            font-weight: bold;
+            font-size: 0.75rem;
+        }
+        
+        /* Status indicator */
+        .status-dot {
+            width: 0.5rem;
+            height: 0.5rem;
+            border-radius: 9999px;
+            background-color: #22c55e;
+            display: inline-block;
+        }
+        
+        /* Revoke button */
+        .btn-revoke {
+            background: none;
+            border: none;
+            color: #f87171;
+            font-size: 0.75rem;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-revoke:hover {
+            color: #dc2626;
+        }
+        
+        .text-end {
+            text-align: right;
+        }
+        
+        .text-center {
+            text-align: center;
+        }
+        
+        .inline-block {
+            display: inline-block;
+        }
+    

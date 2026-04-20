@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sales Portal | NYONDO Hardware</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="/css/dashboard_sales.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50">
+
+    <div class="d-flex min-vh-100">
+        <!-- Sidebar -->
+        <aside class="bg-slate-900 text-slate-400 flex-shrink-0 d-flex flex-column" style="width: 16rem;">
+            <div class="p-4 border-bottom border-slate-800">
+                <h1 class="text-white fs-4 fw-bold d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-warehouse text-blue-500"></i> NYONDO
+                </h1>
+                <p class="text-slate-500 text-uppercase mt-1 tracking-widest text-center mb-0" style="font-size: 0.625rem;">Hardware Ltd</p>
+            </div>
+
+            <nav class="flex-grow-1 p-4 d-flex flex-column gap-2">
+                <a href="dashboard_sales.html" class="nav-link-custom">
+                    <i class="fa-solid fa-chart-line" style="width: 1.25rem;"></i> Dashboard
+                </a>
+                <a href="stock_dashboard.html" class="nav-link-custom">
+                    <i class="fa-solid fa-boxes-stacked" style="width: 1.25rem;"></i>  Stock
+                </a>
+                <a href="sales_dashboard.html" class="nav-link-custom">
+                    <i class="fa-solid fa-cart-shopping" style="width: 1.25rem;"></i> Sales
+                </a>
+                <a href="scheme.html" class="nav-link-custom">
+                    <i class="fa-solid fa-credit-card" style="width: 1.25rem;"></i> Credit Scheme
+                </a>
+                
+                <a href="reports.html" class="nav-link-custom">
+                    <i class="fa-solid fa-file-invoice-dollar" style="width: 1.25rem;"></i> Reports
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 d-flex flex-column">
+            <!-- Header -->
+            <header class="bg-white border-bottom border-slate-200 d-flex align-items-center justify-content-between px-4" style="height: 4rem;">
+                <div>
+                    <h2 class="fs-5 fw-semibold text-slate-800 mb-0">Sales Terminal</h2>
+                    <p class="text-slate-500 small mb-0" style="font-size: 0.625rem;">Ready for new hardware transactions</p>
+                </div>
+                <div class="d-flex gap-3">
+                    <a href="new_sale.html" class="btn btn-green px-4 py-2 rounded-lg fw-bold d-flex align-items-center gap-2 shadow-sm transition" style="font-size: 0.875rem; text-decoration: none;">
+    <i class="fa-solid fa-plus"></i> New Sale
+</a>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="p-4 d-flex flex-column gap-4">
+                <!-- Alert Banner -->
+                <div class="alert-custom">
+                    <div class="d-flex align-items-center justify-content-between flex-wrap gap-2">
+                        <div class="d-flex align-items-center gap-3">
+                            <i class="fa-solid fa-truck text-blue-500"></i>
+                            <p class="text-blue-800 small fw-medium mb-0" >
+                                Reminder: Free transport for orders ≥ 500,000 Shs within 10km. [cite: 6]
+                            </p>
+                        </div>
+                        <span class="text-blue-600 fw-bold" style="font-size: 0.625rem;">Fee: 30,000 Shs otherwise [cite: 7]</span>
+                    </div>
+                </div>
+
+                <!-- Stats Cards -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-4">
+                        <div class="card-stats">
+                            <p class="text-slate-500 fw-bold text-uppercase tracking-wider mb-0" style="font-size: 0.625rem;">Your Sales (Today)</p>
+                            <h3 class="fs-2 fw-bold text-slate-800 mt-1">UGX 850,000</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card-stats">
+                            <p class="text-slate-500 fw-bold text-uppercase tracking-wider mb-0" style="font-size: 0.625rem;">Scheme Receipts Issued</p>
+                            <h3 class="fs-2 fw-bold text-slate-800 mt-1">12</h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="card-stats">
+                            <p class="text-slate-500 fw-bold text-uppercase tracking-wider mb-0" style="font-size: 0.625rem;">Available Cement Stock</p>
+                            <h3 class="fs-2 fw-bold text-slate-800 mt-1">142 Bags</h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Transactions Table -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="px-4 py-3 border-bottom border-slate-100 d-flex justify-content-between align-items-center">
+                        <h3 class="fw-bold text-slate-800 mb-0" style="font-size: 0.875rem;">Recent Transactions</h3>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table-custom mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Client</th>
+                                    <th>Items</th>
+                                    <th>Total (UGX)</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="fw-medium">21/03/2026</td>
+                                    <td class="fw-medium">Individual Buyer</td>
+                                    <td>Iron Bars (10mm) x5</td>
+                                    <td>225,000</td>
+                                    <td><span class="badge-paid">PAID</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="fw-medium">03/04/2026</td>
+                                    <td class="fw-medium">Asiimire P. (Scheme)</td>
+                                    <td>Cement Deposit</td>
+                                    <td>300,000</td>
+                                    <td><span class="badge-temp">TEMP RECEIPT</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

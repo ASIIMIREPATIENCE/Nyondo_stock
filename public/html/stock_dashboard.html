@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stock Overview | NYONDO Hardware</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="/css/stock_dashboard.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50">
+
+    <div class="d-flex min-vh-100">
+        <!-- Sidebar -->
+        <aside class="bg-slate-900 text-slate-400 flex-shrink-0 d-flex flex-column" style="width: 16rem;">
+            <div class="p-4 border-bottom border-slate-800">
+                <h1 class="text-white fs-4 fw-bold d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-warehouse text-blue-500"></i> NYONDO
+                </h1>
+                <p class="text-slate-500 text-uppercase mt-1 tracking-widest text-center mb-0" style="font-size: 0.625rem;">Hardware Ltd</p>
+            </div>
+
+            <nav class="flex-grow-1 p-4 d-flex flex-column gap-2">
+                <a href="dashboard_admin.html" class="nav-link-custom">
+                    <i class="fa-solid fa-chart-line" style="width: 1.25rem;"></i> Dashboard
+                </a>
+                <a href="stock_dashboard.html" class="nav-link-custom">
+                    <i class="fa-solid fa-boxes-stacked" style="width: 1.25rem;"></i>  Stock
+                </a>
+                <a href="new_sale.html" class="nav-link-custom">
+                    <i class="fa-solid fa-cart-shopping" style="width: 1.25rem;"></i>  Sales
+                </a>
+                <a href="scheme.html" class="nav-link-custom">
+                    <i class="fa-solid fa-credit-card" style="width: 1.25rem;"></i> Credit Scheme
+                </a>
+               
+                <a href="reports.html" class="nav-link-custom">
+                    <i class="fa-solid fa-file-invoice-dollar" style="width: 1.25rem;"></i> Reports
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 d-flex flex-column">
+            <!-- Header -->
+            <header class="bg-white border-bottom border-slate-200 d-flex align-items-center justify-content-between px-4" style="height: 4rem;">
+                <h2 class="fs-5 fw-semibold text-slate-800 mb-0">Inventory & Pricing Control</h2>
+                <div class="d-flex gap-3">
+                    <a href="stock_reg.html" class="btn-add-stock">
+                        <i class="fa-solid fa-plus"></i> ADD NEW STOCK
+                    </a>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="p-4 d-flex flex-column gap-4">
+                <!-- Stats Cards -->
+                <div class="row g-4">
+                    <div class="col-12 col-md-6">
+                        <div class="stats-card">
+                            <p class="stats-title">Total Inventory Value (Cost)</p>
+                            <h3 class="stats-value text-slate-800">18,450,000 <small style="font-size: 0.75rem; font-weight: normal;">UGX</small></h3>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6">
+                        <div class="stats-card">
+                            <p class="stats-title">Expected Revenue</p>
+                            <h3 class="stats-value text-blue-600">22,120,000 <small style="font-size: 0.75rem; font-weight: normal;">UGX</small></h3>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Inventory Table -->
+                <div class="bg-white rounded-xl border border-slate-200 shadow-sm overflow-hidden">
+                    <div class="section-header">
+                        <h3 class="section-title">Official Product Inventory</h3>
+                        <span class="small-note">All Prices in UGX</span>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table-custom mb-0">
+                            <thead>
+                                <tr>
+                                    <th>Item Description</th>
+                                    <th class="text-center">Qty</th>
+                                    <th class="text-end">Purchase Price</th>
+                                    <th class="text-end">Selling Price</th>
+                                    <th class="text-end">Margin</th>
+                                    <th class="text-center">Status</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr class="hover-bg-slate-50 transition">
+                                    <td class="fw-bold text-slate-800">Cement (CEM IIN)</td>
+                                    <td class="text-center font-mono">150</td>
+                                    <td class="text-end text-slate-500">28,000</td>
+                                    <td class="text-end fw-bold text-blue-600">32,000</td>
+                                    <td class="text-end text-green-600 fw-medium">+4,000</td>
+                                    <td class="text-center"><span class="badge-instock">In Stock</span></td>
+                                </tr>
+                                <tr class="hover-bg-slate-50 transition">
+                                    <td class="fw-bold text-slate-800">Iron Bars (12mm)</td>
+                                    <td class="text-center font-mono">45</td>
+                                    <td class="text-end text-slate-500">38,500</td>
+                                    <td class="text-end fw-bold text-blue-600">45,000</td>
+                                    <td class="text-end text-green-600 fw-medium">+6,500</td>
+                                    <td class="text-center"><span class="badge-instock">In Stock</span></td>
+                                </tr>
+                                <tr class="hover-bg-slate-50 transition">
+                                    <td class="fw-bold text-slate-800">Iron Sheets (G28)</td>
+                                    <td class="text-center font-mono">80</td>
+                                    <td class="text-end text-slate-500">39,000</td>
+                                    <td class="text-end fw-bold text-blue-600">45,000</td>
+                                    <td class="text-end text-green-600 fw-medium">+6,000</td>
+                                    <td class="text-center"><span class="badge-instock">In Stock</span></td>
+                                </tr>
+                                <tr class="hover-bg-slate-50 transition">
+                                    <td class="fw-bold text-slate-800">Nails (3 inch)</td>
+                                    <td class="text-center font-mono text-red-600">12</td>
+                                    <td class="text-end text-slate-500">3,500</td>
+                                    <td class="text-end fw-bold text-blue-600">5,000</td>
+                                    <td class="text-end text-green-600 fw-medium">+1,500</td>
+                                    <td class="text-center"><span class="badge-lowstock">Low Stock</span></td>
+                                </tr>
+                                <tr class="hover-bg-slate-50 transition">
+                                    <td class="fw-bold text-slate-800">Wire Mesh</td>
+                                    <td class="text-center font-mono">25</td>
+                                    <td class="text-end text-slate-500">37,000</td>
+                                    <td class="text-end fw-bold text-blue-600">45,000</td>
+                                    <td class="text-end text-green-600 fw-medium">+8,000</td>
+                                    <td class="text-center"><span class="badge-instock">In Stock</span></td>
+                                </tr>
+                                <tr class="hover-bg-slate-50 transition">
+                                    <td class="fw-bold text-slate-800">Paint (White 20L)</td>
+                                    <td class="text-center font-mono">30</td>
+                                    <td class="text-end text-slate-500">105,000</td>
+                                    <td class="text-end fw-bold text-blue-600">120,000</td>
+                                    <td class="text-end text-green-600 fw-medium">+15,000</td>
+                                    <td class="text-center"><span class="badge-instock">In Stock</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

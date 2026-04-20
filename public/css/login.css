@@ -1,0 +1,154 @@
+<style>
+        /* Custom styles to replace Tailwind utilities */
+        body {
+            background-color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 1rem;
+        }
+        
+        .login-card {
+            width: 100%;
+            max-width: 28rem;
+            padding: 2rem;
+            background-color: #ffffff;
+            border-radius: 1rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border: 1px solid #f1f5f9;
+        }
+        
+        .icon-circle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 4rem;
+            height: 4rem;
+            background-color: #2563eb;
+            color: white;
+            border-radius: 50%;
+            margin-bottom: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .icon-circle i {
+            font-size: 1.5rem;
+        }
+        
+        .form-label-custom {
+            display: block;
+            font-size: 0.875rem;
+            font-weight: 600;
+            color: #334155;
+            margin-bottom: 0.5rem;
+        }
+        
+        .input-group-custom {
+            position: relative;
+        }
+        
+        .input-icon {
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            display: flex;
+            align-items: center;
+            padding-left: 0.75rem;
+            color: #94a3b8;
+            z-index: 3;
+        }
+        
+        .input-field {
+            width: 100%;
+            padding: 0.75rem 0.75rem 0.75rem 2.5rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+        }
+        
+        .input-field:focus {
+            outline: none;
+            border-color: transparent;
+            box-shadow: 0 0 0 2px #3b82f6;
+        }
+        
+        .btn-login {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: #2563eb;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .btn-login:hover {
+            background-color: #1d4ed8;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+        }
+        
+        .btn-login:active {
+            transform: scale(0.98);
+        }
+        
+        .checkbox-custom {
+            border-radius: 0.25rem;
+            border-color: #cbd5e1;
+        }
+        
+        .checkbox-custom:checked {
+            background-color: #2563eb;
+        }
+        
+        .link-custom {
+            color: #2563eb;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.875rem;
+        }
+        
+        .link-custom:hover {
+            color: #1d4ed8;
+        }
+        
+        .text-slate-600 { color: #475569; }
+        .text-slate-700 { color: #334155; }
+        .text-slate-800 { color: #1e293b; }
+        .text-slate-500 { color: #64748b; }
+        .text-slate-400 { color: #94a3b8; }
+        .text-blue-600 { color: #2563eb; }
+        
+        .tracking-widest { letter-spacing: 0.1em; }
+        
+        .form-spacing > :not(:first-child) {
+            margin-top: 1.5rem;
+        }
+        
+        .remember-forgot {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 1rem 0;
+        }
+        
+        .register-link {
+            text-align: center;
+            margin-top: 1.5rem;
+        }
+        
+        .register-link p {
+            margin-bottom: 0;
+            font-size: 0.875rem;
+            color: #475569;
+        }
+        
+        hr {
+            margin: 1rem 0;
+        }
+    </style>

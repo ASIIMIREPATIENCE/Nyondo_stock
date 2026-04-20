@@ -1,0 +1,166 @@
+
+        /* Custom styles to replace Tailwind utilities */
+        .bg-slate-50 { background-color: #f8fafc; }
+        .bg-slate-900 { background-color: #0f172a; }
+        .bg-slate-800 { background-color: #1e293b; }
+        .bg-white { background-color: #ffffff; }
+        .bg-blue-600 { background-color: #2563eb; }
+        
+        .text-slate-400 { color: #94a3b8; }
+        .text-slate-500 { color: #64748b; }
+        .text-slate-800 { color: #1e293b; }
+        .text-white { color: #ffffff; }
+        .text-blue-400 { color: #60a5fa; }
+        .text-blue-500 { color: #3b82f6; }
+        .text-orange-400 { color: #fb923c; }
+        
+        .border-slate-200 { border-color: #e2e8f0; }
+        .border-slate-800 { border-color: #1e293b; }
+        .border-slate-100 { border-color: #f1f5f9; }
+        
+        .hover-bg-slate-800:hover { background-color: #1e293b; }
+        .hover-text-white:hover { color: #ffffff; }
+        .hover-bg-blue-700:hover { background-color: #1d4ed8; }
+        
+        .tracking-widest { letter-spacing: 0.1em; }
+        .tracking-wider { letter-spacing: 0.05em; }
+        .tracking-custom { letter-spacing: 0.2em; }
+        
+        .transition { transition: all 0.3s ease; }
+        
+        .rounded-xl { border-radius: 0.75rem; }
+        .rounded-lg { border-radius: 0.5rem; }
+        
+        .shadow-sm { box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05); }
+        .shadow-inner { box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05); }
+        .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        
+        .w-5 { width: 1.25rem; }
+        
+        /* Custom nav link styles */
+        .nav-link-custom {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 0.75rem;
+            border-radius: 0.5rem;
+            transition: all 0.3s ease;
+            color: #94a3b8;
+            text-decoration: none;
+        }
+        
+        .nav-link-custom:hover {
+            background-color: #1e293b;
+            color: #ffffff;
+        }
+        
+        /* Form input styles */
+        .form-input-custom {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            transition: all 0.3s ease;
+        }
+        
+        .form-input-custom:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #3b82f6;
+            border-color: transparent;
+        }
+        
+        .form-select-custom {
+            width: 100%;
+            padding: 0.75rem;
+            background-color: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            font-size: 0.875rem;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        
+        .form-select-custom:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px #3b82f6;
+            border-color: transparent;
+        }
+        
+        /* Section header styles */
+        .section-header {
+            font-size: 0.75rem;
+            font-weight: 900;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            border-bottom: 1px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* Calculation box styles */
+        .calculation-box {
+            background-color: #0f172a;
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            color: white;
+            box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.05);
+        }
+        
+        .calculation-row {
+            display: flex;
+            justify-content: space-between;
+            font-size: 0.875rem;
+            margin-bottom: 0.75rem;
+        }
+        
+        .calculation-total {
+            border-top: 1px solid #1e293b;
+            padding-top: 0.75rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .btn-register {
+            width: 100%;
+            background-color: #2563eb;
+            color: white;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            font-weight: bold;
+            font-size: 0.875rem;
+            letter-spacing: 0.1em;
+            border: none;
+            box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .btn-register:hover {
+            background-color: #1d4ed8;
+            transform: scale(0.98);
+            box-shadow: 0 20px 25px -5px rgba(37, 99, 235, 0.3);
+        }
+        
+        .btn-register:active {
+            transform: scale(0.98);
+        }
+        
+        .card-custom {
+            background-color: #ffffff;
+            border-radius: 0.75rem;
+            border: 1px solid #e2e8f0;
+            box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+            padding: 2rem;
+        }
+        
+        .form-spacing > * {
+            margin-bottom: 1.5rem;
+        }
+        
+        .input-group-spacing > * {
+            margin-bottom: 1rem;
+        }
+    

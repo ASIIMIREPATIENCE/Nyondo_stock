@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scheme Registration | NYONDO Hardware</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="/css/scheme_reg.css" rel="stylesheet">
+</head>
+<body class="bg-slate-50">
+
+    <div class="d-flex min-vh-100">
+        <!-- Sidebar -->
+        <aside class="bg-slate-900 text-slate-400 flex-shrink-0 d-flex flex-column" style="width: 16rem;">
+            <div class="p-4 border-bottom border-slate-800">
+                <h1 class="text-white fs-4 fw-bold d-flex align-items-center gap-2">
+                    <i class="fa-solid fa-warehouse text-blue-500"></i> NYONDO
+                </h1>
+                <p class="text-slate-500 text-uppercase mt-1 tracking-widest text-center mb-0" style="font-size: 0.625rem;">Hardware Ltd</p>
+            </div>
+
+            <nav class="flex-grow-1 p-4 d-flex flex-column gap-2">
+                <a href="dashboard_sales.html" class="nav-link-custom">
+                    <i class="fa-solid fa-chart-line" style="width: 1.25rem;"></i> Dashboard
+                </a>
+                <a href="stock_dashboard.html" class="nav-link-custom">
+                    <i class="fa-solid fa-boxes-stacked" style="width: 1.25rem;"></i> Stock
+                </a>
+                <a href="new_sale.html" class="nav-link-custom">
+                    <i class="fa-solid fa-cart-shopping" style="width: 1.25rem;"></i>  Sales
+                </a>
+                <a href="scheme.html" class="nav-link-custom">
+                    <i class="fa-solid fa-credit-card" style="width: 1.25rem;"></i> Credit Scheme
+                </a>
+                
+                <a href="reports.html" class="nav-link-custom">
+                    <i class="fa-solid fa-file-invoice-dollar" style="width: 1.25rem;"></i> Reports
+                </a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-grow-1 d-flex flex-column">
+            <!-- Header -->
+            <header class="bg-white border-bottom border-slate-200 d-flex align-items-center justify-content-between px-4" style="height: 4rem;">
+                <div class="d-flex align-items-center gap-4">
+                    <a href="#" class="text-slate-400 transition hover-text-blue-600">
+                        <i class="fa-solid fa-arrow-left"></i>
+                    </a>
+                    <h2 class="fs-5 fw-semibold text-slate-800 mb-0">New Member Enrollment</h2>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="p-4 d-flex justify-content-center">
+                <div class="form-card">
+                    
+                    <!-- Hero Header -->
+                    <div class="hero-header">
+                        <h3 class="hero-title">Salary Earner Program</h3>
+                        <p class="hero-subtitle">Ensure all details match the applicant's Government issued ID.</p>
+                    </div>
+
+                    <!-- Form -->
+                    <form class="p-4">
+                        <!-- Identity Verification Section -->
+                        <div class="form-section">
+                            <h4 class="section-header">Identity Verification</h4>
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label>Full Names (As on ID)</label>
+                                    <input type="text" placeholder="e.g. Okello Moses" class="form-input-custom">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label>NIN Number</label>
+                                    <input type="text" placeholder="CM00000000000" class="form-input-custom">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact & Employment Section -->
+                        <div class="form-section">
+                            <h4 class="section-header">Contact & Employment</h4>
+                            <div class="row g-3">
+                                <div class="col-12 col-md-6">
+                                    <label>Valid Phone Number</label>
+                                    <input type="tel" placeholder="+256..." class="form-input-custom">
+                                </div>
+                                <div class="col-12 col-md-6">
+                                    <label>Place of Work</label>
+                                    <input type="text" placeholder="Company/Organization Name" class="form-input-custom">
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Initial Intent Section -->
+                        <div class="form-section">
+                            <h4 class="section-header">Initial Intent</h4>
+                            <div class="row g-3">
+                                <div class="col-12 col-md-4">
+                                    <label class="checkbox-card">
+                                        <input type="checkbox">
+                                        <span class="checkbox-label">Cement</span>
+                                    </label>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <label class="checkbox-card">
+                                        <input type="checkbox">
+                                        <span class="checkbox-label">Iron Sheets</span>
+                                    </label>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <label class="checkbox-card">
+                                        <input type="checkbox">
+                                        <span class="checkbox-label">Iron Bars</span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Form Buttons -->
+                        <div class="pt-4 d-flex gap-4">
+                            <button type="submit" class="btn-enroll">
+                                ENROLL CUSTOMER
+                            </button>
+                            <button type="reset" class="btn-clear">
+                                Clear
+                            </button>
+                        </div>
+                    </form>
+
+                    <!-- Footer Note -->
+                    <div class="footer-note">
+                        <p class="footer-text">
+                            <i class="fa-solid fa-shield-halved me-1"></i> Data is encrypted for NYONDO General Hardware Compliance
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

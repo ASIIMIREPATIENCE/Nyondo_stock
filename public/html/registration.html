@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | NYONDO General Hardware</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link href="/css/registration.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="register-card">
+        <div class="text-center mb-4">
+            <h1 class="fs-2 fw-bold text-slate-800 mb-2">Staff Registration</h1>
+            <p class="text-slate-500 mb-0">Create a new account to access the hardware system</p>
+        </div>
+
+        <form action="login.html">
+            <div class="row g-3 mb-3">
+                <div class="col-12 col-md-6">
+                    <label class="form-label-custom" name="fullName">Full Name</label>
+                    <input type="text" placeholder="Enter your full name" class="form-input-custom" name="fullName">
+                </div>
+                <div class="col-12 col-md-6">
+                    <label class="form-label-custom" name="staffId">Staff ID</label>
+                    <input type="text" placeholder="Enter your staff ID" class="form-input-custom" name="staffId">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label-custom" name="role">Role</label>
+                <select class="form-select-custom" name="role   ">
+                    <option value="manager">Manager (Full Access)</option>
+                    <option value="sales">Sales Person (Billing Only)</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label-custom" name="email">Email / Username</label>
+                <input type="email" placeholder="name@nyondo.com" class="form-input-custom">
+            </div>
+
+            <div class="mb-4">
+                <label class="form-label-custom" name="password">Password</label>
+                <input type="password" placeholder="••••••••" class="form-input-custom" name="password">
+            </div>
+
+            <button type="submit" class="btn-register">
+                Register Account
+            </button>
+        </form>
+
+        <p class="text-center text-slate-600 small mt-4 mb-0">
+            Already have an account? 
+            <a href="login.html" class="link-custom">Log In</a>
+        </p>
+    </div>
+
+    <!-- Bootstrap JS Bundle (optional, for interactive components) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
